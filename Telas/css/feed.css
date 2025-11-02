@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho (retângulo no topo) */
+.cabecalho-principal {
+  background-color: #031020; /* cor do retângulo */
+  color: #F6F6F6;           /* cor do texto */
+  height: 300px;           /* altura do retângulo */
+  display: flex;          /* centraliza o conteúdo */
+  flex-direction: column;
+  align-items: center;    /* alinha verticalmente */
+  justify-content: center;/* centraliza horizontalmente */
+  position: fixed;        /* fixa no topo da página */
+  top: 0;                 /* encosta no topo */
+  width: 100%;            /* ocupa toda a largura */
+  z-index: 1000;          /* fica acima de outros elementos */
+}
+
+.Titulo-principal {
+  font-size: 40px;        /* tamanho da fonte */
+  font-family: 'Palanquin Dark';      /* negrito */
+}
+
+.Texto-cabecalho {
+  font-size: 24px;        /* tamanho da fonte */
+  margin-top: 10px;  
+  font-family: 'Work Sans';    /* espaçamento superior */
+}
+
+/* Container da barra */
+.escolha-curso {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-family: 'Work Sans', sans-serif;
+}
+
+/* Caixa de seleção (select) */
+.escolha-curso select {
+  background-color: #031020;        /* mesmo tom do fundo */
+  color: #F6F6F6;                   /* texto branco */
+  border: 2px solid #F6F6F6;        /* borda clara */
+  border-radius: 25px;              /* bem arredondado */
+  padding: 12px 22px;
+  font-size: 18px;
+  outline: none;
+  appearance: none;                 /* remove a seta padrão */
+  cursor: pointer;
+  width: 270px;                     /* largura fixa parecida com a imagem */
+  text-align: center;               /* texto centralizado */
+  transition: 0.3s ease;
+}
+
+/* Mudança de cor ao passar o mouse */
+.escolha-curso select:hover {
+  background-color: #0a1b33;
+}
+
+/* Botão IR */
+.Botao-pesquisa {
+  background-color: #69A3EF;
+  color: #031020;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 35px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.Botao-pesquisa:hover {
+  background-color: #85b8f7;
+}
+
+.escolha-curso select {
+  background-image: url("data:image/svg+xml;utf8,<svg fill='white' height='16' viewBox='0 0 24 24' width='16' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 16px;
+}
+
+main {
+  margin-top: 100px;
+  padding: 20px;
+}

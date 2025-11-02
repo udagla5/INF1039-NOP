@@ -11,3 +11,5 @@ Para isso,  é preciso ativar o ambiente virtual do projeto.
 ```. site_env/Scripts/activate```
 4. Com o ambiente ativado, instale as extensões necessárias 
 ```pip install -r requirements.txt```
+5. Agora inicie o projeto Django
+```Django admin start ```
